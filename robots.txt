@@ -1,0 +1,17 @@
+# ------------------------------------------------------------------
+# DEMO-ENTWURF – diese Seite soll (noch) nicht in Suchmaschinen erscheinen.
+# Alle Seiten tragen zusätzlich <meta name="robots" content="noindex,nofollow">.
+#
+# So wird die Seite zum Livegang freigeschaltet:
+#   1. Unten "Disallow: /" durch "Allow: /" ersetzen.
+#   2. In index.html, impressum.html und datenschutz.html die Zeile
+#      <meta name="robots" content="noindex,nofollow"> entfernen.
+#   3. Sitemap-URL (und canonical/og:url) auf die echte Domain umstellen.
+# Hinweis: Suchmaschinen lesen robots.txt nur im Wurzelverzeichnis einer
+# Domain (z. B. https://www.beispiel.de/robots.txt) – auf einer eigenen
+# Domain greift diese Datei, auf github.io/projektname/ maßgeblich das noindex.
+# ------------------------------------------------------------------
+User-agent: *
+Disallow: /
+
+Sitemap: https://pawanmultani1610.github.io/demo-nadines-nice-hair/sitemap.xml
