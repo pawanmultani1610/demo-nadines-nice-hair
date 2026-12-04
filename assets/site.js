@@ -176,24 +176,6 @@
       lenis.on('scroll', function(e){ var v = Math.min(Math.abs(e.velocity||0), 40); track.style.animationDuration = (38 - v*.6) + 's'; });
     }
 
-    /* custom cursor + magnetic */
-    if (matchMedia('(hover:hover) and (pointer:fine)').matches){
-      var c = document.querySelector('.cursor'), d = document.querySelector('.cursor-dot');
-      var xc = gsap.quickTo(c,'x',{duration:.45,ease:'power3'}), yc = gsap.quickTo(c,'y',{duration:.45,ease:'power3'});
-      var xd = gsap.quickTo(d,'x',{duration:.08}), yd = gsap.quickTo(d,'y',{duration:.08});
-      addEventListener('mousemove', function(e){ xc(e.clientX); yc(e.clientY); xd(e.clientX); yd(e.clientY); });
-      document.querySelectorAll('a,button,.reel,.svc-row').forEach(function(el){
-        el.addEventListener('mouseenter', function(){ c.classList.add('is-hover'); });
-        el.addEventListener('mouseleave', function(){ c.classList.remove('is-hover'); });
-      });
-      document.querySelectorAll('[data-magnetic]').forEach(function(el){
-        el.addEventListener('mousemove', function(e){
-          var r = el.getBoundingClientRect();
-          gsap.to(el, {x:(e.clientX - r.left - r.width/2)*.25, y:(e.clientY - r.top - r.height/2)*.35, duration:.4, ease:'power3'});
-        });
-        el.addEventListener('mouseleave', function(){ gsap.to(el, {x:0, y:0, duration:.7, ease:'elastic.out(1,.4)'}); });
-      });
-    }
     addEventListener('load', function(){ ScrollTrigger.refresh(); });
   }
 

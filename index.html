@@ -40,14 +40,6 @@ img{display:block;max-width:100%}
 .loader-bar{width:min(260px,60vw);height:1px;background:var(--line);position:relative;overflow:hidden}
 .loader-bar i{position:absolute;inset:0;background:var(--acc);transform-origin:left;transform:scaleX(0)}
 .loader-count{font-family:var(--fm);font-size:.75rem;color:var(--muted);letter-spacing:.2em}
-/* ---------- cursor ---------- */
-.cursor,.cursor-dot{display:none}
-@media (hover:hover) and (pointer:fine){
- .motion .cursor{display:block;position:fixed;left:0;top:0;width:38px;height:38px;margin:-19px 0 0 -19px;border:1px solid var(--acc);border-radius:50%;pointer-events:none;z-index:90;transition:width .3s,height .3s,margin .3s,background .3s,border-color .3s;mix-blend-mode:difference}
- .motion .cursor-dot{display:block;position:fixed;left:0;top:0;width:6px;height:6px;margin:-3px 0 0 -3px;background:var(--acc);border-radius:50%;pointer-events:none;z-index:91}
- .motion .cursor.is-hover{width:74px;height:74px;margin:-37px 0 0 -37px;background:var(--acc);border-color:transparent}
- .motion body{cursor:none}.motion a,.motion button{cursor:none}
-}
 /* ---------- header ---------- */
 .locbar{border-bottom:1px solid var(--line);background:var(--bg)}
 .locbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding-top:.55rem;padding-bottom:.55rem;color:var(--muted)}
@@ -245,13 +237,12 @@ footer nav a{text-decoration:none}footer nav a:hover{color:var(--acc)}
 <body>
 <div class="loader" aria-hidden="true"><div class="loader-name"><span>N</span><span>a</span><span>d</span><span>i</span><span>n</span><span>e</span><span>&#x27;</span><span>s</span><span>&nbsp;</span><span>N</span><span>i</span><span>c</span><span>e</span><span>&nbsp;</span><span>H</span><span>a</span><span>i</span><span>r</span></div><div class="loader-bar"><i></i></div><div class="loader-count">000</div></div>
 <div class="grain" aria-hidden="true"></div>
-<div class="cursor" aria-hidden="true"></div><div class="cursor-dot" aria-hidden="true"></div>
 <div class="demo-note"><b>Demo-Entwurf</b> · unverbindlicher Design-Vorschlag – keine offizielle Website von Nadine&#x27;s Nice Hair</div>
 <div class="locbar"><div class="wrap mono"><span class="hide-sm">Altlußheimer Straße 19 · 68809 Neulußheim</span><span class="live" id="liveStatus"><i></i><span>Di–Fr 9–18 · Do bis 19 · Sa 8–12</span></span></div></div>
 <header class="nav" id="nav"><div class="wrap">
- <a class="brand" href="#top" data-magnetic>Nadine’s <em style="font-style:italic;color:var(--acc)">Nice Hair</em><small>Friseursalon · Neulußheim</small></a>
+ <a class="brand" href="#top">Nadine’s <em style="font-style:italic;color:var(--acc)">Nice Hair</em><small>Friseursalon · Neulußheim</small></a>
  <nav><ul><li><a href="#leistungen">Leistungen</a></li><li><a href="#warum">Salon</a></li><li><a href="#bewertung">Bewertung</a></li><li><a href="#standort">Standort</a></li></ul></nav>
- <a class="btn" href="tel:+49620533727" data-magnetic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.8 16.6a1 1 0 0 0 1.2-.3l.4-.5A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.5.4a1 1 0 0 0-.3 1.2 14 14 0 0 0 6.4 6.4"/></svg><span>06205 33727</span></a>
+ <a class="btn" href="tel:+49620533727"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.8 16.6a1 1 0 0 0 1.2-.3l.4-.5A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.5.4a1 1 0 0 0-.3 1.2 14 14 0 0 0 6.4 6.4"/></svg><span>06205 33727</span></a>
 </div></header>
 <main id="top">
 <section class="hero" id="hero">
@@ -262,7 +253,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:var(--acc)}
   <div class="hero-kicker mono" data-hero-fade><span>Friseursalon</span><span>Neulußheim</span><span>4,7 ★ bei Google</span></div>
   <h1 class="disp" id="heroTitle">Nice Hair, <em>mitten in Neulußheim.</em></h1>
   <p class="hero-sub" data-hero-fade>Nadine's Nice Hair ist Ihr Friseursalon in der Altlußheimer Straße 19 – donnerstags bis 19 Uhr, samstags schon ab 8 Uhr geöffnet.</p>
-  <div class="hero-cta" data-hero-fade><a class="btn" href="tel:+49620533727" data-magnetic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.8 16.6a1 1 0 0 0 1.2-.3l.4-.5A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.5.4a1 1 0 0 0-.3 1.2 14 14 0 0 0 6.4 6.4"/></svg> 06205 33727</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Nadine%27s%20Nice%20Hair%2C%20Altlu%C3%9Fheimer%20Stra%C3%9Fe%2019%2C%2068809%20Neulu%C3%9Fheim" target="_blank" rel="noopener" data-magnetic>Route planen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+  <div class="hero-cta" data-hero-fade><a class="btn" href="tel:+49620533727"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.8 16.6a1 1 0 0 0 1.2-.3l.4-.5A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.5.4a1 1 0 0 0-.3 1.2 14 14 0 0 0 6.4 6.4"/></svg> 06205 33727</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Nadine%27s%20Nice%20Hair%2C%20Altlu%C3%9Fheimer%20Stra%C3%9Fe%2019%2C%2068809%20Neulu%C3%9Fheim" target="_blank" rel="noopener">Route planen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
  </div>
  <div class="hero-side" data-hero-fade>
   <div class="hero-rating"><b>4,7</b><div><div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="mono" style="font-size:.6rem;color:var(--muted)">15 Google-Bewertungen</div></div></div>
@@ -287,7 +278,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:var(--acc)}
   <div class="rate-num"><span data-count="4.7" data-dec="1">4,7</span><small> / 5</small></div>
   <div class="rate-stars" style="--pct:0%" data-pct="94%"><div class="bgs" style="display:flex;gap:6px"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="fgs"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div></div>
   <p style="color:var(--muted)">Durchschnitt aus <b style="color:var(--fg)">15 Bewertungen</b> im öffentlichen Google-Profil (Stand: Dezember 2026).</p>
-  <div style="margin-top:1.6rem"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Nadine%27s%20Nice%20Hair%2C%20Altlu%C3%9Fheimer%20Stra%C3%9Fe%2019%2C%2068809%20Neulu%C3%9Fheim" target="_blank" rel="noopener" data-magnetic>Bewertungen auf Google lesen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+  <div style="margin-top:1.6rem"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Nadine%27s%20Nice%20Hair%2C%20Altlu%C3%9Fheimer%20Stra%C3%9Fe%2019%2C%2068809%20Neulu%C3%9Fheim" target="_blank" rel="noopener">Bewertungen auf Google lesen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
  </div>
  <div>
   <div class="stats"><div class="stat"><b><span data-count="4.7" data-dec="1">4,7</span></b><span>Sterne bei Google</span></div><div class="stat"><b><span data-count="15" data-dec="0">15</span></b><span>Bewertungen</span></div><div class="stat"><b><span data-count="5" data-dec="0">5</span></b><span>Tage pro Woche geöffnet</span></div></div>
@@ -304,7 +295,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:var(--acc)}
     <div class="row"><span class="mono">Adresse</span><span>Altlußheimer Straße 19<br>68809 Neulußheim</span></div>
     <div class="row"><span class="mono">Telefon</span><a class="tel" href="tel:+49620533727">06205 33727</a></div>
     
-    <div class="contact-actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Nadine%27s%20Nice%20Hair%2C%20Altlu%C3%9Fheimer%20Stra%C3%9Fe%2019%2C%2068809%20Neulu%C3%9Fheim" target="_blank" rel="noopener" data-magnetic>Route planen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="btn ghost" href="tel:+49620533727" data-magnetic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.8 16.6a1 1 0 0 0 1.2-.3l.4-.5A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.5.4a1 1 0 0 0-.3 1.2 14 14 0 0 0 6.4 6.4"/></svg> Anrufen</a></div>
+    <div class="contact-actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Nadine%27s%20Nice%20Hair%2C%20Altlu%C3%9Fheimer%20Stra%C3%9Fe%2019%2C%2068809%20Neulu%C3%9Fheim" target="_blank" rel="noopener">Route planen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="btn ghost" href="tel:+49620533727"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.8 16.6a1 1 0 0 0 1.2-.3l.4-.5A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.5.4a1 1 0 0 0-.3 1.2 14 14 0 0 0 6.4 6.4"/></svg> Anrufen</a></div>
    </div>
   </div>
  </div>
@@ -312,7 +303,7 @@ footer nav a{text-decoration:none}footer nav a:hover{color:var(--acc)}
 <section class="bigcta"><div class="wrap">
  <div class="kicker mono" data-reveal style="justify-content:center">Termin vereinbaren</div>
  <h2 class="disp" data-split>Bereit für <em>nice hair?</em></h2>
- <a class="btn" href="tel:+49620533727" data-magnetic data-reveal><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.8 16.6a1 1 0 0 0 1.2-.3l.4-.5A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.5.4a1 1 0 0 0-.3 1.2 14 14 0 0 0 6.4 6.4"/></svg> 06205 33727</a>
+ <a class="btn" href="tel:+49620533727" data-reveal><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.8 16.6a1 1 0 0 0 1.2-.3l.4-.5A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.5.4a1 1 0 0 0-.3 1.2 14 14 0 0 0 6.4 6.4"/></svg> 06205 33727</a>
 </div></section>
 </main>
 <footer><div class="wrap">

@@ -9,7 +9,7 @@ Boutique-Salon in Tiefgrün und Messing: Playfair Display + DM Sans, Bogenfenste
 
 - Cinematic Hero mit Ken-Burns-Zoom, Letterbox-Intro, Filmkorn und Vignette
 - Preloader, Split-Text-Headlines, Scroll-Reveals und Parallax (GSAP + ScrollTrigger), Smooth Scroll (Lenis)
-- Custom Cursor und magnetische Buttons (Desktop), animierter Bewertungszähler, Marquee-Band
+- Animierter Bewertungszähler, Marquee-Band
 - Wochenplan mit Hervorhebung des heutigen Tages und Live-Status (Europe/Berlin)
 - Mobile Anruf-Leiste; `prefers-reduced-motion` wird respektiert (keine Animationen, alle Inhalte sichtbar)
 
